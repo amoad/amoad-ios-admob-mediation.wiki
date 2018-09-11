@@ -104,7 +104,7 @@ request.testDevices = ["deviceID"]
 - ViewControllerから、作成したviewを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
 
 ```
-[例、swift]
+[例 ViewController, swift]
 
 let request = GADRequest()
 // 作成したadViewをcustomEventへ渡す
