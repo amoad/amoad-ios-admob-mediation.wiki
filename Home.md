@@ -72,6 +72,16 @@ AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で�
 GADMobileAds.configure(withApplicationID: "AppID")
 ```
 
+- adUnitIDの指定
+
+adUnitIDには、AdMob管理画面で登録した広告ユニットIDを指定してください。
+
+```
+[swift]
+let adUnitID = "adUnitID"
+bannerView.adUnitID = adUnitID
+```
+
 - テスト時のdeviceIDの指定
 
 テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。
@@ -81,6 +91,10 @@ GADMobileAds.configure(withApplicationID: "AppID")
 let request = GADRequest()
 request.testDevices = ["deviceID"]
 ```
+
+### バナー広告に関して
+
+
 
 ## その他、関連ドキュメント
 - [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
