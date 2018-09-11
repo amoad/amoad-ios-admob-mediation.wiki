@@ -97,4 +97,5 @@ request.testDevices = ["deviceID"]
 
 
 ## その他、関連ドキュメント
+- [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
 - [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
