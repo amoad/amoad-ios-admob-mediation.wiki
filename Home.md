@@ -70,5 +70,14 @@ AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で�
 GADMobileAds.configure(withApplicationID: "AppID")
 ```
 
+- テスト時のdeviceIDの指定
+
+テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。
+[swift]
+```
+let request = GADRequest()
+request.testDevices = ["deviceID"]
+```
+
 ## その他、関連ドキュメント
 - [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
