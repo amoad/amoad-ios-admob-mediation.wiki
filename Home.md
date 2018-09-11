@@ -36,9 +36,10 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ## 実装ガイド
 
-- 実装については、AMoAdMoPubDemoを参考にしてください。
+- 実装については、amoad-ios-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+- AMoAd広告に対する各Propertyの割り当て、AMoAdSDK　DelegateメソッドからのGoogleMobileAdsSDKのDelegateメソッドへの通知などは、自由にカスタマイズして使用する事が可能となっております。
 
 - 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
 
@@ -46,19 +47,12 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ### Adapterファイル一覧
 
-| 広告種類        | Classファイル名 |
+| 広告種類        | CustomEventClassファイル名 |
 | ------------- |:-------------:|
-| インライン広告      | AMoAdMoPubAdapterBanner.swift |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.swift |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
-
-#### インフィードAfiO広告の利用について
-- 自動更新に対応していないため、インフィードAfiO広告用のViewController内のMPAdViewインスタンスに対し、下記プロパティを割り当ててください。
-- サンプルswift
-```
-mopubView.stopAutomaticallyRefreshingContents()
-```
+| インライン広告      | AMoAdAdMobAdapterBanner.swift |
+| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial.swift |
+| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.swift |
+| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.swift |
 
 ## その他、関連ドキュメント
-- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
+- [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
