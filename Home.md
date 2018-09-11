@@ -35,6 +35,7 @@ iOS 8.0 以降、 Xcode 9 以降
 - [Google-Mobile-Ads-SDK 導入 参考](https://developers.google.com/admob/ios/quick-start)
 
 ### STEP3: AMoAdAdMobAdapterの導入
+
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: AdMob管理画面での各種設定
