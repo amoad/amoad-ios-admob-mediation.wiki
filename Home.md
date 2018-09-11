@@ -94,7 +94,7 @@ request.testDevices = ["deviceID"]
 
 ### バナー広告に関して
 
-
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。
 
 ## その他、関連ドキュメント
 - [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
