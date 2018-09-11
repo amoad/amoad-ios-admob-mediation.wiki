@@ -1,6 +1,6 @@
 ## AdMob 管理画面
 
-- [AdMob管理画面リンク](https://apps.admob.com/)
+- [AdMob管理画面URL](https://apps.admob.com/)
 
 ## STEP1 Appの登録
 
@@ -34,3 +34,5 @@
 - eCPMの指定によって、配信比率が変わります。（数値が高いほど広告が出やすくなります）
 - 広告ユニットを設定 > Class Nameに、App名.CustomEventClass名を指定します。（例えば、バナーの場合、App.AMoAdAdMobAdapterBannerとなります。）
 - 広告ユニットを設定 > Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
+
+・ AdMob管理画面における変更の反映は、多少時間を有する場合があります。
