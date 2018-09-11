@@ -28,20 +28,7 @@ iOS 8.0 以降、 Xcode 9 以降
 ### STEP2: Google-Mobile-Ads-SDKの導入
 - [Google-Mobile-Ads-SDK 導入 参考](https://developers.google.com/admob/ios/quick-start)
 
-#### Bridging Header の設定 (Swift)
-- mopub-ios-sdk導入後、 Bridging Headerに下記コードを追加しimportしてください。
-```
-@import MoPub;
-```
-
-#### Other Linker Flagsの設定
-TARGETS → Build Settings → Other Linker Flagsにおいて、
-```
-$(inherited) -ObjC -framework "MoPub"
-```
-を追加してください。
-
-### STEP3: AMoAdMoPubAdapterの導入
+### STEP3: AMoAdAdMobAdapterの導入
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: MoPub管理画面での各種設定
