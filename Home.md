@@ -65,16 +65,18 @@ iOS 8.0 以降、 Xcode 9 以降
 - アプリIDの指定
 
 AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で登録したアプリIDを指定します。
-[swift]
+
 ```
+[swift]
 GADMobileAds.configure(withApplicationID: "AppID")
 ```
 
 - テスト時のdeviceIDの指定
 
 テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。
-[swift]
+
 ```
+[swift]
 let request = GADRequest()
 request.testDevices = ["deviceID"]
 ```
