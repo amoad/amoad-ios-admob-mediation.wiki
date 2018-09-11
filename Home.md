@@ -31,8 +31,8 @@ iOS 8.0 以降、 Xcode 9 以降
 ### STEP3: AMoAdAdMobAdapterの導入
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
-### STEP4: MoPub管理画面での各種設定
-- [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
+### STEP4: AdMob管理画面での各種設定
+- [AdMob管理画面ガイド]( AdMob-管理画面ガイド )
 
 ## 実装ガイド
 
