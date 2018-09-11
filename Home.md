@@ -54,5 +54,15 @@ iOS 8.0 以降、 Xcode 9 以降
 | インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.swift |
 
+### 初期設定
+
+- アプリIDの指定
+
+AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で登録したアプリIDを指定します。
+[swift]
+```
+GADMobileAds.configure(withApplicationID: "AppID")
+```
+
 ## その他、関連ドキュメント
 - [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
