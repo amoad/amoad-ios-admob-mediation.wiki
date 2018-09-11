@@ -105,6 +105,7 @@ request.testDevices = ["deviceID"]
 
 ```
 [例、swift]
+
 let request = GADRequest()
 // 作成したadViewをcustomEventへ渡す
 let extras = GADCustomEventExtras()
@@ -112,6 +113,7 @@ let extras = GADCustomEventExtras()
 // forLabelには管理画面で作成したcustomEventのlabel名を入力してください
 extras.setExtras(["adView": adView], forLabel: "customEventlabel名")
 request.register(extras)
+
 ```
 
 ## その他、関連ドキュメント
