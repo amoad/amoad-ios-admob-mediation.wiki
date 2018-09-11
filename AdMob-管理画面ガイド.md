@@ -30,7 +30,9 @@
 - メディエーション > メディエーショングループを作成から、メディエーショングループを作成してください。（フォーマットには、該当する広告ユニットのフォーマットと同じものを指定してください。）
 - 広告ユニット > 広告ユニットを追加から、作成した広告ユニットを追加してください。
 - 広告のソース > カスタムイベントを追加から、カスタムイベントを追加してください。（eCPMの指定によって、配信比率が変わります。数値が高いほど広告が出やすくなります）
-- 広告ユニットを設定 > Class Nameに、App名.CustomEventClass名を指定します。（例えば、バナーの場合、App.AMoAdAdMobAdapterBannerとなります。）
+- 広告ユニットを設定 > Class Nameに、appName.CustomEventClass名を指定します。（例えば、バナーの場合、appName.AMoAdAdMobAdapterBannerとなります。）
+- project内に複数のtargetsが存在し、project名とtarget名が異なる場合は、appName_targetName.classNameと指定してください。
+- 詳しくは [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/custom-events)を参考にしてください。
 - 広告ユニットを設定 > Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
 
 ・ AdMob管理画面における変更の反映は、多少時間を有する場合があります。
