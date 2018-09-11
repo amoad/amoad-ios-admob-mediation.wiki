@@ -4,13 +4,13 @@
 
 ## STEP1 Appの登録
 
-- AdMob 管理画面にログインし、 アプリ > アプリを追加 より、 利用されるアプリの登録を行ってください。
+- AdMob 管理画面にログインし、 アプリ > アプリを追加 より、 利用されるアプリの登録をしてください。
 
 ・ アプリ登録後、発行されるアプリIDを控えておいてください。（メディエーション機能実装時に、ApplicationIDとして利用します。）
 
 ## STEP2 広告ユニットの登録
 
-- 広告ユニット > 広告ユニットを追加から、広告ユニットの追加をしてください。
+- 広告ユニット > 広告ユニットを追加から、広告ユニットを追加してください。
 - 該当する広告ユニット一覧は、下記を参考にしてください。
 
 ・ 広告ユニット対応一覧
@@ -25,21 +25,12 @@
 
 ・ 広告ユニット作成後、表示される広告ユニットIDを控えてください。（メディエーション実装時に、adUnitIdとして利用します。）
 
-## Networksの登録
+## STEP3 メディエーションの登録
 
-Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。<br/>
-また、追加後に追加したネットワークのEnabledがONになっているか確認してください。
-
-・ Eventとjsonデータの登録
-広告種類によって、それぞれEventとjsonデータを登録してください。
-
-| 広告種類        | Custom Event Class | Custom Event Class Data |
-| ------------- |:-------------:| ------------- |
-| インライン広告      | AMoAdMoPubAdapterBanner | {"sid": "sidの値を入力してください"} |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial | {"sid": "sidの値を入力してください"} |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewのファイル名を入力してください"} |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio | {"sid": "sidの値を入力してください"} |
-
-## Segmentの設定
-
-Segments > Global Segment一覧で、作成したad unit一覧に対し、AMoAdのネットワークのEnabledがONになっているか確認してください。
+- メディエーション > メディエーショングループを作成から、メディエーショングループを作成してください。
+- フォーマットには、該当する広告ユニットのフォーマットと同じものを指定してください。
+- 広告ユニット > 広告ユニットを追加から、作成した広告ユニットを追加してください。
+- 広告のソース > カスタムイベントを追加から、カスタムイベントを追加してください。
+- eCPMの指定によって、配信比率が変わります。（数値が高いほど広告が出やすくなります）
+- 広告ユニットを設定 > Class Nameに、App名.CustomEventClass名を指定します。（例えば、バナーの場合、App.AMoAdAdMobAdapterBannerとなります。）
+- 広告ユニットを設定 > Parameterに、AMoAd管理画面で発行される広告枠のsidを指定してください。
