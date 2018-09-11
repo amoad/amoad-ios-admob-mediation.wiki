@@ -94,7 +94,25 @@ request.testDevices = ["deviceID"]
 
 ### バナー広告に関して
 
-- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。
+#### ローテーションについて
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
+
+### インフィードAfio広告に関して
+
+- GADBannerView、GADCustomEventBannerを利用した、バナー広告としての配信となります。
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
+- ViewControllerから、作成したviewを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
+
+```
+[例、swift]
+let request = GADRequest()
+// 作成したadViewをcustomEventへ渡す
+let extras = GADCustomEventExtras()
+// setExtrasのkeyには"adView"を指定してください
+// forLabelには管理画面で作成したcustomEventのlabel名を入力してください
+extras.setExtras(["adView": adView], forLabel: "customEventlabel名")
+request.register(extras)
+```
 
 ## その他、関連ドキュメント
 - [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
