@@ -46,6 +46,7 @@ iOS 8.0 以降、 Xcode 9 以降
 - 実装については、amoad-ios-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+
 - AMoAd広告に対する各Propertyの割り当て、AMoAdSDK　DelegateメソッドからのGoogleMobileAdsSDKのDelegateメソッドへの通知などは、自由にカスタマイズして使用する事が可能となっております。
 
 - 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
