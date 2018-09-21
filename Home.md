@@ -24,7 +24,7 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ### STEP1: AMoAd SDKの導入
 
-- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+- 詳しくは下記のリンク先の、amoad-ios-sdk 導入ガイドをご参考にしてください。
 
 - [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
 
