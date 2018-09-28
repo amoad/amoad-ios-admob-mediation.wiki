@@ -71,6 +71,8 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ### 初期設定
 
+- 初期設定については [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start) Get Started を参考に実装してください。  
+
 - アプリIDの指定
 
 AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で登録したアプリIDを指定します。
