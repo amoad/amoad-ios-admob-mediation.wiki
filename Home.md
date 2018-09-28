@@ -83,10 +83,11 @@ GADMobileAds.configure(withApplicationID: "AppID")
 
 - テスト時のdeviceIDの指定
 
-テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。
+テスト時の実機debugに関しては、各device毎のIDを指定する必要があります。  
 
 ```
 [swift]
+
 let request = GADRequest()
 request.testDevices = ["deviceID"]
 ```
