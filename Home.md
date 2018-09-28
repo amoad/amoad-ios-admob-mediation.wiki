@@ -45,15 +45,20 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ## 実装ガイド
 
-- 実装については、amoad-ios-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
+### メディエーションの基本仕様について
 
-- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+1. ViewControllerにおいて Google Mobile Ads SDK を利用して広告枠を作成する。  
+2. 作成した広告枠をload -> CustomEventClass がcallされる。  
+3. CustomEventClassにおいて AMoAd SDK を利用してAMoAd広告枠が作成される。  
+上記のような流れになっております。  
 
-- AMoAd広告に対する各Propertyの割り当て、AMoAdSDK　DelegateメソッドからのGoogleMobileAdsSDKのDelegateメソッドへの通知などは、自由にカスタマイズして使用する事が可能となっております。
+- 詳しくは [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/custom-events) ・
+ [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki) を参考にしてください。
 
-- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+- 実装に関しては、amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
 
-- [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
+広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
 
 ### CustomEventClass 一覧
 
