@@ -76,18 +76,9 @@ iOS 8.0 以降、 Xcode 9 以降
 AppDelegate > didFinishLaunchingWithOptionsにおいて、AdMob管理画面で登録したアプリIDを指定します。
 
 ```
-[swift]
+[AppDelegate.swift]
+
 GADMobileAds.configure(withApplicationID: "AppID")
-```
-
-- adUnitIDの指定
-
-adUnitIDには、AdMob管理画面で登録した広告ユニットIDを指定してください。
-
-```
-[swift]
-let adUnitID = "adUnitID"
-bannerView.adUnitID = adUnitID
 ```
 
 - テスト時のdeviceIDの指定
