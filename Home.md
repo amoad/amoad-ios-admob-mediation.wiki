@@ -98,27 +98,30 @@ request.testDevices = ["deviceID"]
 
 - [Google Mobile Ads SDK for iOS > Banner Ads](https://developers.google.com/admob/ios/banner) を参考に実装してください。  
 
-#### ローテーションについて
 - AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
 （AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。）
 
+### インターステイシャル広告について
+
+- [Google Mobile Ads SDK for iOS > Interstitial Ads](https://developers.google.com/admob/ios/interstitial) を参考に実装してください。  
+
 ### インフィードAfio広告に関して
 
+- [Google Mobile Ads SDK for iOS > Banner Ads](https://developers.google.com/admob/ios/banner) を参考に実装してください。  
+
 - GADBannerView、GADCustomEventBannerを利用した、バナー広告としての配信となります。
-- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。
 - ViewControllerから、作成したviewを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
 
 ```
-[例 ViewController, swift]
+[例: swift]
 
 let request = GADRequest()
-
-// 作成したadViewをcustomEventへ渡す
 let extras = GADCustomEventExtras()
 
 // setExtrasのkeyには"adView"を指定してください
-// forLabelには管理画面で作成したcustomEventのlabel名を入力してください
-extras.setExtras(["adView": adView], forLabel: "customEventlabel名")
+// forLabelには管理画面で作成したCustomEventのlabel名を入力してください
+extras.setExtras(["adView": adView], forLabel: "CustomEventlabel名")
 request.register(extras)
 
 ```
