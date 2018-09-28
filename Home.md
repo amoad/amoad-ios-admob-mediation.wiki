@@ -125,3 +125,8 @@ extras.setExtras(["adView": adView], forLabel: "CustomEventlabel名")
 request.register(extras)
 
 ```
+
+### インターステイシャルAfio広告に関して
+
+- [Google Mobile Ads SDK for iOS > Interstitial Ads](https://developers.google.com/admob/ios/interstitial) を参考に実装してください。  
+
