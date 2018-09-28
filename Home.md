@@ -55,14 +55,14 @@ iOS 8.0 以降、 Xcode 9 以降
 
 - [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
 
-### Adapterファイル一覧
+### CustomEventClass 一覧
 
-| 広告種類        | CustomEventClassファイル名 |
+| 広告種類        | CustomEventClass名 |
 | ------------- |:-------------:|
-| インライン広告      | AMoAdAdMobAdapterBanner.swift |
-| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial.swift |
-| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio.swift |
-| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio.swift |
+| インライン広告      | AMoAdAdMobAdapterBanner |
+| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial |
+| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio |
+| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio |
 
 ### 初期設定
 
