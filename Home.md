@@ -55,7 +55,7 @@ iOS 8.0 以降、 Xcode 9 以降
 - 詳しくは [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/custom-events) ・
  [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki) を参考にしてください。
 
-- 実装に関しては、amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
+- また amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
 広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
@@ -130,3 +130,4 @@ request.register(extras)
 
 - [Google Mobile Ads SDK for iOS > Interstitial Ads](https://developers.google.com/admob/ios/interstitial) を参考に実装してください。  
 
+- 実装に関しては、amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
