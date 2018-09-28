@@ -38,6 +38,11 @@ iOS 8.0 以降、 Xcode 9 以降
 
 - 詳しくは [AdMob管理画面ガイド]( AdMob-管理画面ガイド ) を参考にしてください。
 
+#### その他、関連ドキュメント
+
+- [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
+- [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
+
 ## 実装ガイド
 
 - 実装については、amoad-ios-admob-mediation内の、AMoAdAdMobDemoを参考にしてください。
@@ -115,7 +120,3 @@ extras.setExtras(["adView": adView], forLabel: "customEventlabel名")
 request.register(extras)
 
 ```
-
-## その他、関連ドキュメント
-- [AdMob　メディエーションに関して](https://support.google.com/admob/answer/3063564?hl=ja&ref_topic=7383089)
-- [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/quick-start)
