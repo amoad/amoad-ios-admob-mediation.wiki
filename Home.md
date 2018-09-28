@@ -45,7 +45,7 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ## 実装ガイド
 
-### メディエーションの基本仕様について
+### メディエーションの仕様について
 
 1. ViewControllerにおいて Google Mobile Ads SDK を利用して広告枠を作成する。  
 2. 作成した広告枠をload -> CustomEventClass がcallされる。  
