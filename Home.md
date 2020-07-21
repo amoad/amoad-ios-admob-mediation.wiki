@@ -4,10 +4,11 @@
 
 # AMoAd AdMob Mediation for iOS
 
-## 対応バージョン
-iOS 8.0 以降、 Xcode 9 以降
+AdMob Mediation向けのアダプターの一般公開は終了いたしました。
 
 ## 対応広告一覧
+AdMobMediationでAoAdSDKを使用する場合、以下の広告の配信が可能です。
+プリロール広告に関してはAPIによる接続が必要となりますので、サポート窓口までご連絡ください。
 | 広告種類        | 対応可否 |
 | ------------- |:-------------:|
 | インライン広告      | ○ |
@@ -30,9 +31,9 @@ iOS 8.0 以降、 Xcode 9 以降
 
 - [Google-Mobile-Ads-SDK > Get Started](https://developers.google.com/admob/ios/quick-start) を参考に Google Mobile Ads SDK を導入してください。
 
-### STEP3: AMoAdAdMobAdapterの導入
+### STEP3: AMoAdAdMobAdapterの作成
 
-- Project Navigator を開き、amoad-ios-admob-mediation > Modules フォルダ以下のファイルをすべてドラッグ＆ドロップしてください。
+- AdMobMediation向けにAMoAdSDKのアダプターを実装してください。
 
 ### STEP4: AdMob管理画面での各種設定
 
@@ -54,20 +55,6 @@ iOS 8.0 以降、 Xcode 9 以降
 
 - 詳しくは [Google Mobile Ads SDK for iOS](https://developers.google.com/admob/ios/custom-events) ・
  [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki) を参考にしてください。
-
-- また amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
-
-- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
-広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
-
-### CustomEventClass 一覧
-
-| 広告種類        | CustomEventClass名 |
-| ------------- |:-------------:|
-| インライン広告      | AMoAdAdMobAdapterBanner |
-| インターステイシャル広告 | AMoAdAdMobAdapterInterstitial |
-| インフィード AfiO広告 | AMoAdAdMobAdapterInfeedAfio |
-| インタースティシャル AfiO広告 | AMoAdAdMobAdapterInterstitialAfio |
 
 ### 初期設定
 
@@ -111,7 +98,6 @@ request.testDevices = ["deviceID"]
 
 - GADBannerView、GADCustomEventBannerを利用した、バナー広告としての配信となります。
 - AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。
-- ViewControllerから、作成したviewを AMoAdAdMobAdapterInfeedAfio Classに渡す仕様となっています。
 
 ```
 [例: swift]
@@ -129,5 +115,3 @@ request.register(extras)
 ### インターステイシャルAfio広告に関して
 
 - [Google Mobile Ads SDK for iOS > Interstitial Ads](https://developers.google.com/admob/ios/interstitial) を参考に実装してください。  
-
-- 実装に関しては、amoad-ios-admob-mediation > AMoAdAdMobDemoを参考に実装してください。
